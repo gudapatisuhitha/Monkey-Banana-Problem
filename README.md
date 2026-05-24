@@ -1,2 +1,19 @@
 # Monkey-Banana-Problem
-The Monkey Banana Problem is a classical problem in Artificial Intelligence used to explain problem-solving and planning. A monkey in a room wants to reach a hanging banana using a box. It moves the box under the banana, climbs it, and grabs the banana to achieve the goal state.
+🐒 Monkey Banana Problem in Artificial Intelligence
+📌 Problem Statement
+The Monkey Banana Problem is a classical problem in Artificial Intelligence used to demonstrate problem-solving, planning, and state-space search techniques.
+In this problem:
+🐒 A monkey is inside a room.
+🍌 A banana is hanging from the ceiling.
+📦 A box is placed somewhere in the room.
+❌ The monkey cannot reach the banana directly.
+The monkey must perform a sequence of intelligent actions to achieve its goal.
+🔹 Possible Actions
+🚶 Move from one place to another
+📦 Push the box
+🧗 Climb onto the box
+✋ Grab the banana
+🎯 Goal Statement
+The main objective is:
+🍌 The monkey successfully gets the banana.
+
